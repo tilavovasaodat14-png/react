@@ -1,0 +1,162 @@
+/* CovidSect.css */
+.covid-section {
+  padding: 80px 0; /* py-20 */
+  background-color: #ffffff;
+}
+
+.covid-container {
+  max-width: 1250px; /* 312.5 * 4 */
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Asosiy ko'k blok */
+.covid-card {
+  background-color: #211f54;
+  border-radius: 40px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 64px; /* gap-16 */
+  overflow: hidden;
+}
+
+/* Rasm qismi */
+.covid-image-box {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.covid-img {
+  width: 100%;
+  max-width: 500px; /* max-w-125 */
+  object-fit: contain;
+}
+
+/* Matnlar qismi */
+.covid-content {
+  flex: 1;
+  text-align: center;
+  color: white;
+}
+
+.covid-tag {
+  color: #a2a6c4;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-size: 14px;
+  margin-bottom: 16px;
+  display: block;
+}
+
+.covid-title {
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.1;
+  margin: 0 0 24px 0;
+}
+
+.covid-desc {
+  color: #a2a6c4;
+  font-size: 18px;
+  line-height: 1.6;
+  max-width: 576px;
+  margin: 0 auto 40px auto;
+}
+
+/* Tugmalar va Aloqa */
+.covid-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px; /* gap-8 */
+}
+
+.btn-covid-quote {
+  background-color: #007aff;
+  color: white;
+  padding: 20px 40px;
+  border-radius: 16px;
+  font-weight: 700;
+  font-size: 18px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+.btn-covid-quote:hover {
+  background-color: #0056b3;
+}
+
+.btn-covid-quote:active {
+  transform: scale(0.95);
+}
+
+/* Telefon qismi */
+.phone-contact {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.phone-icon-circle {
+  width: 64px;
+  height: 64px;
+  background-color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.phone-icon-img {
+  width: 28px;
+  height: 28px;
+}
+
+.phone-text-box {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.phone-label {
+  font-size: 12px;
+  color: #a2a6c4;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.phone-number {
+  font-size: 20px;
+  font-weight: 700;
+  color: white;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+
+
+/* --- Responsive Layout --- */
+@media (min-width: 768px) {
+  .covid-card { padding: 64px; }
+  .covid-title { font-size: 52px; }
+  .covid-actions { flex-direction: row; }
+  .btn-covid-quote { width: auto; }
+  .phone-number { font-size: 24px; }
+}
+
+@media (min-width: 1024px) {
+  .covid-card { flex-direction: row; }
+  .covid-content { text-align: left; }
+  .covid-image-box { justify-content: flex-start; }
+  .covid-desc { margin-left: 0; margin-right: 0; }
+  .covid-actions { justify-content: flex-start; }
+}

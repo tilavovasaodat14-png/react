@@ -1,0 +1,131 @@
+/* About.css */
+.about-section {
+  padding: 96px 0; /* py-24 */
+  background-color: #ffffff;
+}
+
+.about-container {
+  max-width: 1250px; /* 312.5 * 4 */
+  margin: 0 auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.about-title {
+  font-size: 48px;
+  font-weight: 800;
+  color: #211f54;
+  margin-bottom: 20px;
+}
+
+.about-subtitle {
+  color: #6e7191;
+  max-width: 672px; /* max-w-2xl */
+  margin: 0 auto 64px auto; /* mb-16 */
+  line-height: 1.6;
+}
+
+/* Qadamlar (Steps) qatori */
+.steps-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  margin-bottom: 64px;
+}
+
+.step-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.step-image-wrapper {
+  margin-bottom: 32px;
+  height: 224px; /* h-56 */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.step-img {
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.step-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #211f54;
+  margin-bottom: 16px;
+}
+
+.step-description {
+  color: #6e7191;
+  line-height: 1.6;
+  max-width: 320px;
+}
+
+/* Tugmalar (Buttons) */
+.about-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn-primary {
+  background-color: #007aff;
+  color: white;
+  padding: 20px 40px;
+  border-radius: 16px;
+  font-weight: 700;
+  font-size: 18px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 14px rgba(0, 122, 255, 0.2);
+  width: 100%;
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+}
+
+.btn-primary:active {
+  transform: scale(0.95);
+}
+
+.btn-secondary {
+  border: 1px solid #e5e7eb;
+  background-color: transparent;
+  color: #211f54;
+  padding: 20px 40px;
+  border-radius: 16px;
+  font-weight: 700;
+  font-size: 18px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+.btn-secondary:hover {
+  background-color: #f9fafb;
+}
+
+/* Desktop versiya uchun (Katta ekranlar) */
+@media (min-width: 1024px) {
+  .steps-grid {
+    flex-direction: row; /* Elementlar yonma-yon bo'ladi */
+    justify-content: space-between;
+  }
+
+  .about-actions {
+    flex-direction: row; /* Tugmalar yonma-yon bo'ladi */
+  }
+
+  .btn-primary, .btn-secondary {
+    width: auto; /* Tugmalar o'z hajmiga qaytadi */
+  }
+}

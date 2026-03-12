@@ -1,0 +1,116 @@
+/* Header.css */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+  transition: all 0.3s ease;
+  background-color: white; /* Har doim ko'rinib turishi uchun */
+}
+
+.header.scrolled {
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  padding: 10px 0;
+}
+
+.header.transparent {
+  padding: 20px 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Navigatsiya linklari */
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #1a1a1a;
+  font-weight: 500;
+  font-size: 16px;
+  transition: color 0.2s;
+}
+
+/* O'ng tarafdagi Cart va Tugma */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.cart-text {
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.btn-quote {
+  background-color: #007bff;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 10px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* Burger menyu - DESKTOPDA YASHIRAMIZ */
+.burger-btn {
+  display: none; 
+  flex-direction: column;
+  gap: 6px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.line {
+  width: 30px;
+  height: 2px;
+  background-color: #333;
+  transition: 0.3s;
+}
+
+/* --- RESPONSIVE (Mobil versiya) --- */
+@media (max-width: 1024px) {
+  .nav-menu {
+    position: fixed;
+    top: 70px; /* Header balandligiga qarab */
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: white;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 50px;
+    transform: translateX(100%); /* Menyuni o'ngga yashirish */
+    transition: 0.4s ease;
+  }
+
+  .nav-menu.active {
+    transform: translateX(0); /* Menyuni chiqarish */
+  }
+
+  /* Mobil versiyada desktop qismini yashirish yoki menyu ichiga olish */
+  .header-right {
+    display: none; 
+  }
+
+  .burger-btn {
+    display: flex; /* Faqat mobilda chiqadi */
+  }
+}
